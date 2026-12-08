@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there 👋, I'm Atish Patel
 
-<!--
-**atishpatel7/atishpatel7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Frontend Developer 🚀
 
-Here are some ideas to get you started:
+I'm a BCA student passionate about frontend development. I enjoy learning new technologies and building interactive web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+- 🎓 I'm pursuing BCA.
+- 🌱 I'm learning React.js.
+- 💻 I'm interested in Frontend Development.
+- 🚀 I love building projects and improving my coding skills.
+
+### 🛠️ Technologies & Tools
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Git
+- GitHub
+- Tailwind CSS
+
+### 📚 Currently Learning
+
+- Advanced React concepts
+- React projects
+- Git and GitHub workflows
+
+### 🤝 Connect With Me
+
+ - GitHub: [@atishpatel7](https://github.com/atishpatel7)
+
+
